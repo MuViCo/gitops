@@ -24,8 +24,8 @@ spec:
             - secretRef:
                 name: muvico-prod-secrets
           env:
-            - name: DEMO_URL
-              value: /shared/PLlOXC6kFbsJoryolQzXD8TUUyx9s5b1
+            - name: DEMO_SHARE_TOKEN
+              value: PLlOXC6kFbsJoryolQzXD8TUUyx9s5b1
           readinessProbe:
             httpGet:
               path: /api/terms
